@@ -17,3 +17,5 @@ def pubsub_to_bigquery(event, context):
     errors = client.insert_rows(table, row_to_insert)
     if errors == []:
         print("Row Inserted: " + pubsub_message)
+
+#change to fix vulnerability
