@@ -2,3 +2,5 @@
 google-cloud-bigquery
 
 This is a change in main branch
+
+Adding a change in main.py -- 30.11.2026
